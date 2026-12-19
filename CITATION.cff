@@ -1,0 +1,50 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this version of the dataset.",
+  "type": "dataset",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "title": "《天保醫鑑》卷上附《傷寒金匱備驗冊》（伊佐治重光，千葉大學附屬圖書館亥鼻分館，國書 300055495） / Tenpō ikan — A Directory of Physicians in Kyoto and Nearby Towns, with a Manuscript Supplement",
+  "doi": "10.5281/zenodo.25430053",
+  "version": "0.1.0",
+  "date-released": "2026-12-20",
+  "keywords": [
+    "醫學史",
+    "History of medicine",
+    "日本醫學史",
+    "History of Japanese medicine",
+    "醫師名錄",
+    "Medical directories",
+    "醫療專業",
+    "Medical professions",
+    "醫學書目",
+    "Medical bibliography",
+    "醫學地理",
+    "Medical geography",
+    "醫家傳記",
+    "Medical biography",
+    "京都",
+    "Kyoto",
+    "江戶時代",
+    "Edo period",
+    "眼科史",
+    "History of ophthalmology",
+    "西洋醫學",
+    "Western medicine",
+    "蘭學",
+    "Dutch studies",
+    "漢方醫學",
+    "Kampo medicine",
+    "伊佐治重光",
+    "Isaji Shigemitsu",
+    "數位人文",
+    "Digital humanities"
+  ],
+  "repository-code": "https://github.com/poplolioi11/chiba-300055495-tenpo-ikan",
+  "license": "CC-BY-4.0"
+}
